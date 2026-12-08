@@ -1,0 +1,12 @@
+torch>=2.1.0
+transformers==4.51.1
+accelerate
+huggingface-hub
+numpy
+joblib
+scikit-learn==1.6.1
+pandas
+tqdm
+sentencepiece
+protobuf
+openai>=1

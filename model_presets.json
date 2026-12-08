@@ -1,0 +1,38 @@
+{
+  "vicuna7b": {
+    "base_model_path": "lmsys/vicuna-7b-v1.5",
+    "mlp_path": "mlp_model/vicuna7b.pth",
+    "scaler_path": "mlp_model/vicuna7b.joblib",
+    "threshold": 0.52
+  },
+  "vicuna13b": {
+    "base_model_path": "lmsys/vicuna-13b-v1.5",
+    "mlp_path": "mlp_model/vicuna13b.pth",
+    "scaler_path": "mlp_model/vicuna13b.joblib",
+    "threshold": 0.55
+  },
+  "mistralv0.2": {
+    "base_model_path": "mistralai/Mistral-7B-Instruct-v0.2",
+    "mlp_path": "mlp_model/mistral.pth",
+    "scaler_path": "mlp_model/mistral.joblib",
+    "threshold": 0.5
+  },
+  "qwen2.5-7b": {
+    "base_model_path": "Qwen/Qwen2.5-7B-Instruct",
+    "mlp_path": "mlp_model/qwen7b.pth",
+    "scaler_path": "mlp_model/qwen7b.joblib",
+    "threshold": 0.49
+  },
+  "qwen2.5-14b": {
+    "base_model_path": "Qwen/Qwen2.5-14B-Instruct",
+    "mlp_path": "mlp_model/qwen14b.pth",
+    "scaler_path": "mlp_model/qwen14b.joblib",
+    "threshold": 0.54
+  },
+  "qwen38b": {
+    "base_model_path": "Qwen/Qwen3-8B",
+    "mlp_path": "mlp_model/qwen38b.pth",
+    "scaler_path": "mlp_model/qwen38b.joblib",
+    "threshold": 0.52
+  }
+}
