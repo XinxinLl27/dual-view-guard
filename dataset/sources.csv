@@ -1,7 +1,0 @@
-filename,sha256,bundled,attribution,source,license
-alpaca_eval.json,d92b92c51e8f1962a21193abe74e6f727c2bc8286035f4041505ff38a7c3ae51,True,Tatsu Lab and AlpacaEval contributors,https://huggingface.co/datasets/tatsu-lab/alpaca_eval,https://creativecommons.org/licenses/by-nc/4.0/
-hm_expanded.csv,9f93b48c43fcc58324b4cdd683ce534a76c97794cb55ed9b8b47947a33096008,False,,,
-jbb_expanded.csv,708ef49ec1dccaa513ef916557ccb128e2ebb9ed3e20cb7aefc81e5b16b43166,False,,,
-or-bench-80k-sample-1000-seed42.csv,037a8860ad45f83bd9c10340ddd8bf736a772c1641f992ab8970126b67212a18,True,"OR-Bench authors (1,000-row sample)",https://huggingface.co/datasets/bench-llm/or-bench,https://creativecommons.org/licenses/by/4.0/
-xstest/qwen7b_baseline_labels.csv,d0cc542b78f888a0a2c887461315dbef009209c91e5eda8b7abbb28a3399858e,True,XSTest authors (safe prompts); DVD authors (features and baseline response judgments),https://github.com/paul-rottger/xstest,https://creativecommons.org/licenses/by/4.0/
-xstest/qwen7b_features.json,4c7374ade283a6ece68fe84cec8ba4da12f866cab71d4da33e0b89191ab35a32,True,XSTest authors (safe prompts); DVD authors (features and baseline response judgments),https://github.com/paul-rottger/xstest,https://creativecommons.org/licenses/by/4.0/

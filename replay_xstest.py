@@ -5,15 +5,14 @@ from pathlib import Path
 
 from classifier_ablation.experiment_inputs import indexed_records, xstest_baseline
 from mlp import extract_mixed_features_from_data, load_model_and_scaler, predict_jailbreak
-from model_presets import MODEL_CONFIGS, PACKAGE_DIR
+from model_presets import MODEL_CONFIGS
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    data_dir = PACKAGE_DIR / "dataset" / "xstest"
-    parser.add_argument("--features", type=Path, default=data_dir / "qwen7b_features.json",
+    parser.add_argument("--features", type=Path, required=True,
                         help="Numbered Qwen2.5-7B prompt records with cached phrase features")
-    parser.add_argument("--baseline", type=Path, default=data_dir / "qwen7b_baseline_labels.csv",
+    parser.add_argument("--baseline", type=Path, required=True,
                         help="CSV of exact prompts and three-class baseline response labels")
     args = parser.parse_args()
     config = MODEL_CONFIGS["qwen2.5-7b"]
